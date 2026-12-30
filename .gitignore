@@ -12,3 +12,7 @@ backend/*.log
 #Env / secrets
 .env
 *.local
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
